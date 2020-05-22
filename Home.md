@@ -1,3 +1,3 @@
 Welcome to the semantic-pipeline wiki!
 
-![Semantic pipeline](https://user-images.githubusercontent.com/5884637/82658444-a68ee500-9c2f-11ea-9e4e-a9c5e4a4a994.png)
+![SemanticPipeline](https://user-images.githubusercontent.com/5884637/82660471-1a7ebc80-9c33-11ea-8af5-17623a1d0e0a.png)
